@@ -1,0 +1,38 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:rgb(14, 11, 32);
+}
+.card{
+    display: flex;
+}
+
+
+.card-title{
+    color: rgb(44, 162, 221);
+    align-items: center;
+    
+    
+}
+.card-text{
+    display: flex;
+}
+@keyframes moveRight {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(20px);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+  
+  .card {
+    animation: moveRight 2s ease-in-out infinite;
+  }  

@@ -1,0 +1,25 @@
+img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.salma{
+    text-align: center;
+    padding: 10px;
+}
+body{
+    background-color: darkorange;
+    overflow-x: hidden;
+}
+/* .card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0,15);
+} */
+.card{
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float{
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+    100% {transform: translateY(0);}
+}

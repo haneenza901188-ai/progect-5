@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container-fluid{
+    text-align: center;
+    color: black;
+    background-color:rgb(191, 135, 241);
+    width: 100%;
+}
+.carousel-item img{
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+.card{
+    background-color: rgb(191, 135, 241);
+}
+.card:hover{
+    transition-delay: ease ;
+    background-color:rgb(191, 135, 241);
+    
+}
+.carousel{
+    margin-bottom: 60px;
+}
+
+
+
+
+
+
+
+
+
+
